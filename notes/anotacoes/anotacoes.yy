@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"anotacoes",
+  "name":"anotacoes",
+  "parent":{
+    "name":"BringTheRift",
+    "path":"BringTheRift.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

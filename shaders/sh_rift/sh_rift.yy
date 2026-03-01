@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"sh_rift",
+  "name":"sh_rift",
+  "parent":{
+    "name":"BringTheRift",
+    "path":"BringTheRift.yyp",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

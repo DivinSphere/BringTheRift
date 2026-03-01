@@ -1,0 +1,2 @@
+
+descer_blocos(tabuleiro)
